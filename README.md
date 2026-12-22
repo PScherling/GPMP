@@ -26,7 +26,10 @@ Unlike general identity-management suites, GPMP does not attempt to manage the c
 
 <img alt="image" src="Docs/Assets/dashboard.png" /><br>
 
-
+---
+## Release Signature
+File: GPMP-nightly-RC4-CoreOnly-v0.0.132-Setup.exe
+SHA256: 6a7f9aa95241e9a41ee60a5e81c74ea522d50383b6805c78739ecfb628cde26c
 ---
 
 <br>
