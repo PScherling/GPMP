@@ -1,0 +1,92 @@
+name: Bug report
+description: Report a reproducible defect in a GPMP preview release.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve GPMP. This repository distributes development previews, not stable production releases.
+
+        **Security vulnerabilities:** Do not report them here. Follow [SECURITY.md](https://github.com/PScherling/GPMP/blob/main/SECURITY.md) for private reporting.
+
+        **Privacy:** Do not upload credentials, tokens, customer or domain identifiers, unredacted GPO reports, audit exports, database backups, or sensitive screenshots. Sanitize all evidence before sharing.
+  - type: input
+    id: version
+    attributes:
+      label: GPMP version / release tag
+      description: Use the exact release tag when possible, for example v0.0.132-nightly.
+      placeholder: v0.0.xxx-nightly
+    validations:
+      required: true
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Package profile
+      options:
+        - CoreOnly
+        - Full / CoreWithCompliance
+        - Other or custom
+        - Unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: hosting
+    attributes:
+      label: Hosting mode
+      options:
+        - Windows Service
+        - Interactive
+        - Not installed / installer issue
+        - Unknown
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows Server version, PostgreSQL version, module versions when relevant. Do not include hostnames, AD domain names, usernames, or IP addresses.
+      placeholder: Windows Server 2025; PostgreSQL 18.x
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest repeatable sequence using a test environment, if possible.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized diagnostics (optional)
+      description: Include only redacted error messages, timestamps and relevant installation stages. Never paste secrets or customer data.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the documentation and existing issues.
+          required: true
+        - label: I removed credentials, identifiers, and other confidential data from this report.
+          required: true
+        - label: This is not a security vulnerability report.
+          required: true

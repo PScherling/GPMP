@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GPMP documentation
+    url: https://gpmp.atlassian.net/wiki/x/AoAg
+    about: Installation, configuration, and upgrade guidance.
+  - name: Security vulnerability reporting
+    url: https://github.com/PScherling/GPMP/security/advisories
+    about: Report suspected security vulnerabilities privately; do not disclose details in public issues.
+  - name: GPMP support policy
+    url: https://github.com/PScherling/GPMP/blob/main/SUPPORT.md
+    about: Community support scope, preview-release expectations, and appropriate contact channels.
