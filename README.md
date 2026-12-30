@@ -26,7 +26,7 @@ Traditional Group Policy administration involves moving between directory trees,
 
 GPMP has two complementary areas:
 
-| **Core — everyday Group Policy management** | **Analysis & Compliance — security insight** |
+| **Core - everyday Group Policy management** | **Analysis & Compliance - security insight** |
 | --- | --- |
 | Navigate OUs and GPOs in one workspace; inspect links, inheritance, and reports. | Analyze supported GPO settings, overlaps, and differences with explicit evidence and limitations. |
 | Search and organize policies, including GPMP GPO groups. | Evaluate selected configurations against supported security baseline rules. |
@@ -61,7 +61,7 @@ GPMP also provides analysis and optional Compliance-module capabilities, dependi
 - **Modular architecture:** Compliance components can be packaged separately from GPMP Core.
 
 > [!IMPORTANT]
-> **Package availability:** The latest public release at the time of this README revision, [`v0.0.132-nightly`](https://github.com/PScherling/GPMP/releases/tag/v0.0.132-nightly), publishes **CoreOnly** downloads. It does **not** provide a public Full/Compliance installer in that release. The product-level capabilities described here are not a promise that every feature ships in every public package. Check each release's asset list and notes.
+> **Package availability:** The latest public release at the time of this README revision, [`v0.0.134-nightly-rc1`](https://github.com/PScherling/GPMP/releases/tag/v0.0.134-nightly-rc1), publishes **CoreOnly** downloads. It does **not** provide a public Full/Compliance installer in that release. The product-level capabilities described here are not a promise that every feature ships in every public package. Check each release's asset list and notes.
 
 ## Downloads and release channels
 
@@ -72,13 +72,13 @@ GPMP also provides analysis and optional Compliance-module capabilities, dependi
 | **Nightly / release candidate** | Development/testing builds with evolving functionality. | Currently published |
 | **Stable** | Version passing a defined public release acceptance process. | **Not yet designated** |
 
-**Latest reviewed public preview:** [`v0.0.132-nightly`](https://github.com/PScherling/GPMP/releases/tag/v0.0.132-nightly) (December 22, 2026).
+**Latest reviewed public preview:** [`v0.0.134-nightly-rc1`](https://github.com/PScherling/GPMP/releases/tag/v0.0.134-nightly-rc1) (December 29, 2026).
 
 Its downloadable assets include:
 
-- `GPMP-nightly-RC4-CoreOnly-v0.0.132-Setup.exe` — graphical installer.
-- `GPMP-nightly-RC4-CoreOnly-v0.0.132.zip` — release package for documented deployment workflows.
-- `GPMP-nightly-RC4-CoreOnly-v0.0.132-Setup.json` — setup release metadata.
+- `GPMP-nightly-RC1-CoreOnly-v0.0.134-Setup.exe` — graphical installer.
+- `GPMP-nightly-RC1-CoreOnly-v0.0.134.zip` — release package for documented deployment workflows.
+- `GPMP-nightly-RC1-CoreOnly-v0.0.134-Setup.json` — setup release metadata.
 
 Future releases may change filenames, package profiles, and installation requirements; **always read the specific release notes before installing or upgrading**.
 
